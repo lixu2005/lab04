@@ -3,3 +3,5 @@ main line 1
 main line 2
 main conflict line
 main third change
+zad3 line
+
